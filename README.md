@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/rami-icon.png" width="128" height="128" alt="rami icon: a memory stick with three of its four chips lit">
+  <img src="assets/rami-icon.png" width="96" height="96" alt="rami icon: a memory stick with three of its four chips lit">
 </p>
 
 <h1 align="center">rami</h1>
